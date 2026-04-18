@@ -1,0 +1,13 @@
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+smartwatch_rtos\heap_4.o: D:\MCU_Dev\Keil_5\ARM\ARMCC\Bin\..\include\stdlib.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+smartwatch_rtos\heap_4.o: D:\MCU_Dev\Keil_5\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch_rtos\heap_4.o: D:\MCU_Dev\Keil_5\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch_rtos\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+smartwatch_rtos\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
